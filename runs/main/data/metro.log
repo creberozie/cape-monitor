@@ -1,0 +1,48 @@
+8 districts, 778 suburbs
+== districts: ok (70s)
+odp-tender-awards     1000/17967
+odp-tender-awards     11000/17967
+odp-rfq-awards     1000/91748
+odp-rfq-awards     11000/91748
+odp-rfq-awards     21000/91748
+odp-rfq-awards     31000/91748
+odp-rfq-awards     41000/91748
+odp-rfq-awards     51000/91748
+odp-rfq-awards     61000/91748
+odp-rfq-awards     71000/91748
+odp-rfq-awards     81000/91748
+odp-rfq-awards     91000/91748
+odp → [('odp-tender-awards', '17967 rows'), ('odp-rfq-awards', '91748 rows'), ('odp-property-disposals', '130 rows')] (189s)
+etenders Open {'portal_total': 2074, 'read': 2074, 'new_or_changed': 13} kept so far 13129
+etenders Awarded {'portal_total': 37929, 'read': 10500, 'new_or_changed': 57} kept so far 13176
+etenders Closed {'portal_total': 112932, 'read': 4479, 'new_or_changed': 15} kept so far 13176
+etenders Cancelled {'portal_total': 23388, 'read': 3018, 'new_or_changed': 4} kept so far 13176
+etenders → 13176 Western Cape tenders kept; 1 unreadable 100-record pages; incremental read (1287s)
+== money-fetch: ok (1476s)
+money: {'awards': 3818, 'rfq': 91748, 'bids': 32048, 'etenders': 13176, 'land': 130, 'docs': 750} suppliers 27408 flags Counter({'split': 1247, 'official': 245, 'phone': 187, 'cobid': 180, 'notlowest': 49, 'repeat': 36, 'growth': 26, 'deviation': 18, 'single': 15, 'near': 2}) tenders 3884
+== money-build: ok (12s)
+registry: 2 suppliers with register details (2 with a number printed in published records); provider not configured; 0 looked up this run
+== registry: ok (0s)
+news24 20 
+iol-wc 30 
+capetownetc 10 
+citizen 75 
+dailymaverick 51 
+gitoc 12 
+gitoc-assassination 12 
+210 items kept, 15 name a Cape Town suburb
+== feeds: ok (2s)
+2 pages; 3416 Competition Tribunal cases; 345 name a City supplier; 26 name a Cape Town suburb
+== justice: ok (7s)
+meibc 34 documents from 21 pages (0 page errors)
+mibco 489 documents from 15 pages (0 page errors)
+nbcrfli 61 documents from 13 pages (0 page errors)
+salgbc 2 documents from 3 pages (0 page errors)
+lrs 133 posts
+586 documents; 0 employers matched to supplier profiles
+== labour: ok (81s)
+stellenbosch 233 gazette notices name one of its places
+621 gazettes; 1180 notices kept; 605 City of Cape Town; 736 name an erf; 3 failed
+== gazettes: ok (118s)
+metro money: {'suppliers': 27408, 'flags': 2005, 'tenders': 3884, 'awards': 3818, 'rfq': 91748, 'bids': 32048, 'etenders': 13176, 'land': 130, 'docs': 750}
+check ok
