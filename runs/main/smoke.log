@@ -1,3 +1,4 @@
+waiting for the site: HTTP Error 500: Internal Server Error
 page 200 2830
 districts with data: ['blaauwberg', 'table-bay', 'tygerberg', 'northern', 'southern', 'cape-flats', 'mitchells-plain-khayelitsha', 'helderberg']
   blaauwberg: manifest ok (253 layers); tiles community range request -> HTTP 206, 127 bytes
