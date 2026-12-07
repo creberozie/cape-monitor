@@ -1,4 +1,3 @@
-waiting for the site: HTTP Error 500: Internal Server Error
 page 200 2830
 districts with data: ['blaauwberg', 'table-bay', 'tygerberg', 'northern', 'southern', 'cape-flats', 'mitchells-plain-khayelitsha', 'helderberg']
   blaauwberg: manifest ok (253 layers); tiles community range request -> HTTP 206, 127 bytes
@@ -11,7 +10,7 @@ districts with data: ['blaauwberg', 'table-bay', 'tygerberg', 'northern', 'south
   helderberg: manifest ok (243 layers); tiles community range request -> HTTP 206, 127 bytes
   basemap range request -> HTTP 206 127
   data/metro/money/money.json 200 5515
-  live/news 200 17255
+  live/news 200 16888
   watch page 200 2368
-  watch data 200 {'suppliers': 3161, 'flags': 167, 'tenders': 1867, 'awards': 2227, 'rfq': 2266, 'bids': 2057, 'etenders': 688, 'docs': 3909}
+  watch data 200 {'suppliers': 3161, 'flags': 167, 'tenders': 1867, 'awards': 2227, 'rfq': 2266, 'bids': 2057, 'etenders': 688, 'docs': 3911}
 SMOKE OK
