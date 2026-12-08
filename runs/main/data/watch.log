@@ -1,12 +1,12 @@
-docs → 3912 documents; awards 114, fq 95, rfq 17, bids 619, cancelled 127, open 734, fq_open 1074, rfq_open 282, rfq30 848, scm 2 (91s)
-awards → 2170 tender award rows, 2266 quotation award rows from 210 registers (21 by OCR); 0 failed (227s)
+docs → 3912 documents; awards 114, fq 95, rfq 17, bids 619, cancelled 127, open 734, fq_open 1074, rfq_open 282, rfq30 848, scm 2 (92s)
+awards → 2170 tender award rows, 2266 quotation award rows from 210 registers (21 by OCR); 0 failed (282s)
 bids → 404 tenders, 2057 bids from 610 scanned registers; 0 waiting; 0 failed (1s)
-deviations → 57 deviations from 61 council agendas; 0 waiting; 0 failed (9s)
+deviations → 57 deviations from 61 council agendas; 0 waiting; 0 failed (11s)
 etenders → 688 of 13256 Western Cape records; buyer names ['Stellenbosch Municipality']; similar names left out: [] (0s)
-finance → 99 income/expenditure figures, 58 capital, 39 repairs, 102 creditor months, 39 UIFW figures, 14 audit opinions (8s)
-restricted → 409 restricted suppliers (report of 2026-09-15); tender defaulters register: none listed (5s)
+finance → 113 income/expenditure figures, 67 capital, 48 repairs, 114 creditor months, 42 UIFW figures, 15 audit opinions (9s)
+restricted → 409 restricted suppliers (report of 2026-09-15); tender defaulters register: none listed (6s)
 money: 30 rows name no supplier (text that is not a name), e.g. ['Appointment of Southern', 'of TENDER NUMBER: 26/27', 'PTY)', 'on ZTD GROUP JV MM PROMAN LOGISTICS', 'ROOF ACT (PTY) LTD TENDER NUMBER']
 money: {'awards': 2227, 'rfq': 2266, 'bids': 2057, 'etenders': 688, 'docs': 3912} suppliers 3161 flags Counter({'retender': 51, 'notlowest': 34, 'official': 33, 'split': 24, 'portal': 9, 'deviation': 5, 'phone': 5, 'single': 3, 'restricted': 2, 'near': 1}) tenders 1867
-muni: stellenbosch {'etenders': 688, 'awards': 2170, 'fq': 2266, 'bids': 2057, 'deviations': 57, 'docs': 3912, 'finance': 99, 'uifw': 39, 'audit': 14, 'restricted': 409, 'tribunal': 113, 'gazette': 233}
+muni: stellenbosch {'etenders': 688, 'awards': 2170, 'fq': 2266, 'bids': 2057, 'deviations': 57, 'docs': 3912, 'finance': 113, 'uifw': 42, 'audit': 15, 'restricted': 409, 'tribunal': 113, 'gazette': 233}
 validate_watch: 272 files, counts {'awards': 2227, 'rfq': 2266, 'bids': 2057, 'etenders': 688, 'suppliers': 3161, 'flags': 167}
 validation ok
