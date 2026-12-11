@@ -1,5 +1,5 @@
 8 districts, 778 suburbs
-== districts: ok (64s)
+== districts: ok (68s)
 odp-tender-awards     1000/17967
 odp-tender-awards     11000/17967
 odp-rfq-awards     1000/92013
@@ -12,9 +12,9 @@ odp-rfq-awards     61000/92013
 odp-rfq-awards     71000/92013
 odp-rfq-awards     81000/92013
 odp-rfq-awards     91000/92013
-odp → [('odp-tender-awards', '17967 rows'), ('odp-rfq-awards', '92013 rows'), ('odp-property-disposals', '130 rows')] (76s)
+odp → [('odp-tender-awards', '17967 rows'), ('odp-rfq-awards', '92013 rows'), ('odp-property-disposals', '130 rows')] (89s)
 etenders FAILED eTenders status 1 start 0: https://www.etenders.gov.za/Home/PaginatedTenderOpportunities?draw=1&start=0&length=500&status=1: <urlopen error _ssl.c:994: The handshake operation timed out>
-== money-fetch: ok (309s)
+== money-fetch: ok (322s)
 money: {'awards': 3818, 'rfq': 92013, 'bids': 32128, 'etenders': 13292, 'land': 130, 'docs': 751} suppliers 27566 flags Counter({'split': 1252, 'official': 248, 'phone': 188, 'cobid': 180, 'notlowest': 49, 'repeat': 36, 'growth': 26, 'deviation': 18, 'single': 15, 'near': 3}) tenders 3888
 == money-build: ok (10s)
 registry: 2 suppliers with register details (2 with a number printed in published records); provider not configured; 0 looked up this run
@@ -23,11 +23,11 @@ news24 20
 iol-wc 30 
 capetownetc 10 
 citizen 75 
-dailymaverick 51 
+dailymaverick 52 
 gitoc 12 
 gitoc-assassination 12 
-210 items kept, 7 name a Cape Town suburb
-== feeds: ok (1s)
+211 items kept, 7 name a Cape Town suburb
+== feeds: ok (2s)
 1 pages; 3418 Competition Tribunal cases; 349 name a City supplier; 26 name a Cape Town suburb
 == justice: ok (5s)
 meibc 34 documents from 21 pages (0 page errors)
@@ -36,9 +36,9 @@ nbcrfli 61 documents from 13 pages (0 page errors)
 salgbc 2 documents from 3 pages (0 page errors)
 lrs 134 posts
 588 documents; 0 employers matched to supplier profiles
-== labour: ok (105s)
-stellenbosch 235 gazette notices name one of its places
-626 gazettes; 1185 notices kept; 607 City of Cape Town; 739 name an erf; 3 failed
-== gazettes: ok (136s)
+== labour: ok (102s)
+stellenbosch 236 gazette notices name one of its places
+628 gazettes; 1191 notices kept; 609 City of Cape Town; 741 name an erf; 3 failed
+== gazettes: ok (135s)
 metro money: {'suppliers': 27566, 'flags': 2015, 'tenders': 3888, 'awards': 3818, 'rfq': 92013, 'bids': 32128, 'etenders': 13292, 'land': 130, 'docs': 751}
 check ok
