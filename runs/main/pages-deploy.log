@@ -2,11 +2,13 @@
  ⛅️ wrangler 4.168.0 (update available 4.173.1)
 ───────────────────────────────────────────────
 ✨ Compiled Worker successfully
-Uploading... (12552/12553)
+Uploading... (12279/12553)
+Uploading... (12370/12553)
+Uploading... (12462/12553)
 Uploading... (12553/12553)
-✨ Success! Uploaded 1 files (12552 already uploaded) (1.16 sec)
+✨ Success! Uploaded 274 files (12279 already uploaded) (2.48 sec)
 
 ✨ Uploading _headers
 ✨ Uploading Functions bundle
 🌎 Deploying...
-✨ Deployment complete! Take a peek over at https://4ff57e60.cape-monitor.pages.dev
+✨ Deployment complete! Take a peek over at https://34e73fe0.cape-monitor.pages.dev
