@@ -1,5 +1,5 @@
-data index: [('blaauwberg', '2026-12-07'), ('table-bay', '2026-12-07'), ('tygerberg', '2026-12-07'), ('northern', '2026-12-07'), ('southern', '2026-12-07'), ('cape-flats', '2026-12-07'), ('mitchells-plain-khayelitsha', '2026-12-07'), ('helderberg', '2026-12-07')] metro 2026-12-13T18:31:09+00:00
-search index: 854058 erven in 116 files, 853685 addresses in 448 files, 7487 places
+data index: [('blaauwberg', '2026-12-14'), ('table-bay', '2026-12-14'), ('tygerberg', '2026-12-14'), ('northern', '2026-12-14'), ('southern', '2026-12-14'), ('cape-flats', '2026-12-14'), ('mitchells-plain-khayelitsha', '2026-12-14'), ('helderberg', '2026-12-14')] metro 2026-12-14T15:53:56+00:00
+search index: 854053 erven in 116 files, 853704 addresses in 448 files, 8316 places
 
 > cape-monitor@1.0.0 prebuild
 > npm run vendor
@@ -27,15 +27,14 @@ dist/assets/gate-D8p32kZd.js       55.97 kB │ gzip:  19.56 kB
 dist/assets/dist-DwhOg3L3.js      217.56 kB │ gzip:  56.25 kB
 dist/assets/main-BUu7X1gw.js    1,187.53 kB │ gzip: 334.86 kB
 
-[32m✓ built in 29.81s[39m
-[33m[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 29.5s of this 29.8s build (99%).
+[32m✓ built in 29.54s[39m
+[33m[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 29.2s of this 29.5s build (99%).
 The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
-  - plugin vite:prepare-out-dir renderStart (99%, 29.4s, 1 call)
-2 callbacks are listed without a time. Their calls overlapped, so the time inside one call includes work from other calls. To find their cost, profile the build with `node --cpu-prof`:
-  - plugin vite:css transform (3 calls)
+  - plugin vite:prepare-out-dir renderStart (99%, 29.2s, 1 call)
+1 callback is listed without a time. Its calls overlapped, so the time inside one call includes work from other calls. To find its cost, profile the build with `node --cpu-prof`:
   - plugin vite:build-html transform (2 calls)
 See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
 [39m
 168 tile files moved under dist/t/
-dist: 12554 files
+dist: 12565 files
 check ok
