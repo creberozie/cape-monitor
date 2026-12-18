@@ -1,10 +1,10 @@
 {
- "run": "50032745911",
+ "run": "50272129909",
  "branch": "main",
  "sha": "b31660013d79309eda12ac9aed90b6d93d0547e4",
- "at": "2026-12-17T10:53:52Z",
+ "at": "2026-12-18T10:19:51Z",
  "url": "https://cape-monitor.pages.dev",
  "deploy_job": "success",
- "district_jobs": "skipped",
- "metro_job": "success"
+ "district_jobs": "",
+ "metro_job": "pending"
 }
