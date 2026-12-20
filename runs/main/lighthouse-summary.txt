@@ -1,2 +1,2 @@
-{'performance': 72, 'accessibility': 95, 'best-practices': 93}
-{'first-contentful-paint': '2.8\xa0s', 'largest-contentful-paint': '2.8\xa0s', 'total-blocking-time': '760\xa0ms', 'cumulative-layout-shift': '0', 'speed-index': '2.8\xa0s'}
+{'performance': 79, 'accessibility': 95, 'best-practices': 93}
+{'first-contentful-paint': '1.3\xa0s', 'largest-contentful-paint': '1.3\xa0s', 'total-blocking-time': '890\xa0ms', 'cumulative-layout-shift': '0', 'speed-index': '1.3\xa0s'}
