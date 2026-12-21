@@ -1,8 +1,8 @@
-docs → 3925 documents; awards 114, fq 95, rfq 17, bids 619, cancelled 128, open 738, fq_open 1075, rfq_open 287, rfq30 850, scm 2 (102s)
-awards → 2170 tender award rows, 2266 quotation award rows from 210 registers (21 by OCR); 0 failed (307s)
+docs → 3925 documents; awards 114, fq 95, rfq 17, bids 619, cancelled 128, open 738, fq_open 1075, rfq_open 287, rfq30 850, scm 2 (95s)
+awards → 2170 tender award rows, 2266 quotation award rows from 210 registers (21 by OCR); 0 failed (226s)
 bids → 404 tenders, 2057 bids from 610 scanned registers; 0 waiting; 0 failed (1s)
-deviations → 58 deviations from 62 council agendas; 0 waiting; 0 failed (12s)
-etenders → 692 of 13396 Western Cape records; buyer names ['Stellenbosch Municipality']; similar names left out: [] (1s)
+deviations → 58 deviations from 62 council agendas; 0 waiting; 0 failed (8s)
+etenders → 692 of 13400 Western Cape records; buyer names ['Stellenbosch Municipality']; similar names left out: [] (0s)
 finance → 113 income/expenditure figures, 67 capital, 48 repairs, 114 creditor months, 42 UIFW figures, 15 audit opinions (9s)
 restricted → 409 restricted suppliers (report of 2026-09-15); tender defaulters register: none listed (7s)
 money: 30 rows name no supplier (text that is not a name), e.g. ['Appointment of Southern', 'of TENDER NUMBER: 26/27', 'PTY)', 'on ZTD GROUP JV MM PROMAN LOGISTICS', 'ROOF ACT (PTY) LTD TENDER NUMBER']

@@ -1,5 +1,5 @@
 8 districts, 778 suburbs
-== districts: ok (62s)
+== districts: ok (64s)
 odp-tender-awards     1000/17967
 odp-tender-awards     11000/17967
 odp-rfq-awards     1000/92013
@@ -12,17 +12,15 @@ odp-rfq-awards     61000/92013
 odp-rfq-awards     71000/92013
 odp-rfq-awards     81000/92013
 odp-rfq-awards     91000/92013
-odp → [('odp-tender-awards', '17967 rows'), ('odp-rfq-awards', '92013 rows'), ('odp-property-disposals', '130 rows')] (50s)
-WARNING city-bids: 1 of 119 bid registers gave no bids (new layout or scanned image?): receiving_and_opening_of_tenders_january-2016.pdf
-docs+registers → 3393 tenders, 32128 bids; 14 increase registers; 0 PDFs failed (13s)
-etenders Open {'portal_total': 1648, 'read': 1648, 'new_or_changed': 1} kept so far 13397
-etenders Awarded {'portal_total': 38793, 'read': 8800, 'new_or_changed': 3} kept so far 13400
-etenders Closed {'portal_total': 114129, 'read': 7401, 'new_or_changed': 0} kept so far 13400
-etenders Cancelled {'portal_total': 23664, 'read': 10506, 'new_or_changed': 1} kept so far 13400
-etenders → 13400 Western Cape tenders kept; 117 unreadable 100-record pages; full read (5234s)
-== money-fetch: ok (5296s)
+odp → [('odp-tender-awards', '17967 rows'), ('odp-rfq-awards', '92013 rows'), ('odp-property-disposals', '130 rows')] (66s)
+etenders Open {'portal_total': 1648, 'read': 1500, 'new_or_changed': 0} kept so far 13400
+etenders Awarded {'portal_total': 38793, 'read': 1500, 'new_or_changed': 0} kept so far 13400
+etenders Closed {'portal_total': 114129, 'read': 1500, 'new_or_changed': 0} kept so far 13400
+etenders Cancelled {'portal_total': 23664, 'read': 1514, 'new_or_changed': 0} kept so far 13400
+etenders → 13400 Western Cape tenders kept; 0 unreadable 100-record pages; incremental read (7s)
+== money-fetch: ok (73s)
 money: {'awards': 3818, 'rfq': 92013, 'bids': 32128, 'etenders': 13400, 'land': 130, 'docs': 752} suppliers 27711 flags Counter({'split': 1252, 'official': 250, 'phone': 190, 'cobid': 180, 'notlowest': 49, 'repeat': 36, 'growth': 26, 'deviation': 18, 'single': 15, 'near': 3}) tenders 3890
-== money-build: ok (12s)
+== money-build: ok (10s)
 registry: 2 suppliers with register details (2 with a number printed in published records); provider not configured; 0 looked up this run
 == registry: ok (0s)
 news24 20 
@@ -33,18 +31,18 @@ dailymaverick 50
 gitoc 12 
 gitoc-assassination 12 
 209 items kept, 10 name a Cape Town suburb
-== feeds: ok (2s)
-172 pages; 3418 Competition Tribunal cases; 350 name a City supplier; 26 name a Cape Town suburb
-== justice: ok (674s)
+== feeds: ok (3s)
+1 pages; 3418 Competition Tribunal cases; 350 name a City supplier; 26 name a Cape Town suburb
+== justice: ok (4s)
 meibc 34 documents from 21 pages (0 page errors)
 mibco 491 documents from 15 pages (0 page errors)
 nbcrfli 61 documents from 13 pages (0 page errors)
 salgbc 2 documents from 3 pages (0 page errors)
 lrs 134 posts
 588 documents; 0 employers matched to supplier profiles
-== labour: ok (100s)
+== labour: ok (91s)
 stellenbosch 236 gazette notices name one of its places
 630 gazettes; 1193 notices kept; 609 City of Cape Town; 742 name an erf; 3 failed
-== gazettes: ok (134s)
+== gazettes: ok (127s)
 metro money: {'suppliers': 27711, 'flags': 2019, 'tenders': 3890, 'awards': 3818, 'rfq': 92013, 'bids': 32128, 'etenders': 13400, 'land': 130, 'docs': 752}
 check ok

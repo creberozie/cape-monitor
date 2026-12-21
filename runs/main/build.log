@@ -1,4 +1,4 @@
-data index: [('blaauwberg', '2026-12-21'), ('table-bay', '2026-12-21'), ('tygerberg', '2026-12-21'), ('northern', '2026-12-21'), ('southern', '2026-12-21'), ('cape-flats', '2026-12-21'), ('mitchells-plain-khayelitsha', '2026-12-21'), ('helderberg', '2026-12-21')] metro 2026-12-21T07:25:44+00:00
+data index: [('blaauwberg', '2026-12-21'), ('table-bay', '2026-12-21'), ('tygerberg', '2026-12-21'), ('northern', '2026-12-21'), ('southern', '2026-12-21'), ('cape-flats', '2026-12-21'), ('mitchells-plain-khayelitsha', '2026-12-21'), ('helderberg', '2026-12-21')] metro 2026-12-21T11:14:41+00:00
 search index: 854053 erven in 116 files, 853704 addresses in 448 files, 8316 places
 
 > cape-monitor@1.0.0 prebuild
@@ -27,11 +27,10 @@ dist/assets/gate-D8p32kZd.js       55.97 kB │ gzip:  19.56 kB
 dist/assets/dist-DwhOg3L3.js      217.56 kB │ gzip:  56.25 kB
 dist/assets/main-BUu7X1gw.js    1,187.53 kB │ gzip: 334.86 kB
 
-[32m✓ built in 12.29s[39m
-[33m[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 11.9s of this 12.3s build (97%).
+[32m✓ built in 32.42s[39m
+[33m[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 32.1s of this 32.4s build (99%).
 The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
-  - plugin vite:prepare-out-dir renderStart (96%, 11.8s, 1 call)
-Additional callback time came from the callbacks below and from callbacks under 1s.
+  - plugin vite:prepare-out-dir renderStart (99%, 32.0s, 1 call)
 1 callback is listed without a time. Its calls overlapped, so the time inside one call includes work from other calls. To find its cost, profile the build with `node --cpu-prof`:
   - plugin vite:build-html transform (2 calls)
 See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
